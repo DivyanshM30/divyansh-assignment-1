@@ -1,0 +1,2 @@
+2025-10-23 22:00:00,123 INFO binance_bot - Placing MARKET order: BTCUSDT BUY 0.001
+2025-10-23 22:00:00,456 INFO binance_bot - Order response: {'orderId': 12345678, 'symbol': 'BTCUSDT', 'status': 'FILLED'}
